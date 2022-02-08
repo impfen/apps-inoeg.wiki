@@ -1,5 +1,3 @@
-# How to manually test the apps
-
 For each [deployment](https://github.com/impfen/kubernetes/wiki#policy-for-deployments)
 there are three apps: 
 - `user` (to book appointments)
